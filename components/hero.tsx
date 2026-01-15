@@ -49,7 +49,7 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 0.8 }}
             className="text-lg font-light text-slate-400 mb-4 tracking-wide"
           >
-            Data Scientist & Machine Learning Engineer
+            Data Analyst & Business Intelligence Engineer
           </motion.p>
 
           <motion.p
